@@ -1,20 +1,20 @@
 {
-  "name": "causalgen",
-  "package": "causalgen",
-  "version": "1.0.0",
-  "title": "مكتبة causalgen — مكتبة causalgen للغة APL للغة APL",
-  "description": "مكتبة causalgen للغة APL. كلمات عربية للغة APL تلف حزمة causalgen.",
-  "entry": "causalgen_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "causalgen"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "causalgen"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-causalgen"
+ "name": "causalgen",
+ "package": "causalgen",
+ "version": "1.0.0",
+ "title": "مكتبة causalgen للغة APL",
+ "description": "مكتبة causalgen للغة APL. كلمات عربية للغة APL تلف حزمة causalgen.",
+ "entry": "causalgen_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "causalgen"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "causalgen"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-causalgen"
 }
