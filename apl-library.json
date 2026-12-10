@@ -3,7 +3,7 @@
  "package": "causalgen",
  "version": "1.0.0",
  "title": "مكتبة causalgen للغة APL",
- "description": "مكتبة causalgen للغة APL. كلمات عربية للغة APL تلف حزمة causalgen.",
+ "description": "توليد بيانات وفق علاقات سببية بأسماء عربية: توزيعات أسية وبواسون.",
  "entry": "causalgen_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
